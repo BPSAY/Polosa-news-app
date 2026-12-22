@@ -1,20 +1,26 @@
 # PROGRESS
 
-## Работает и проверено
-- api/ (Go): тесты зелёные; собирает 10 фидов; round-order, курсор, 422/409/401/404, engine-down.
-- engine/ (C++): BM25, similar, stories, heat, trending; тесты (русская морфология) зелёные.
-- web/ (React): собран; Playwright 1440+390 — лента, тема, поиск, статья, регистрация, лайк,
-  закладка, комментарий. Layout-аудит: без переполнений/наложений/обрезки.
-- mobile/ (Expo SDK 58): typecheck чистый, expo export web OK. Playwright web@390 — лента, тема,
-  статья, регистрация, лайк, закладка. Плюрализация/относительное время ручные (Hermes-safe).
-- Общий аккаунт: закладка на сайте видна в приложении; удаление в приложении убирает на сайте.
-- Engine down: лента heat=0, поиск 503 + сообщение; up: восстановление ~12с.
-- Demo: пустая БД + недоступные фиды => 30 демо-статей (6/тема), баннер.
-- scripts/smoke.ps1 и start.ps1 (UTF-8 BOM).
+## Готово и проверено
+- **api/ (Go)** — тесты зелёные: collector на сэмплах, round order, stable pages,
+  engine-down (heat=0 / поиск 503), 201/422/409/401/404. Собирает 10 фидов, SQLite, демо-сид.
+- **engine/ (C++)** — BM25, tf-idf similar, истории (cosine≥0.30, 48ч, разные источники),
+  heat, trending. Тесты: «заражения»→«заражение», «еще»→«ещё», регистр. Собирается и тестируется в Docker.
+- **web/ (React+Vite)** — собран; Playwright 1440+390: лента, тема, поиск, статья, регистрация,
+  лайк, закладка, комментарий; layout-аудит чистый (нет overflow/overlap/clip/broken-img).
+- **mobile/ (Expo SDK 58)** — typecheck чистый, expo export web OK; Playwright web@390: лента,
+  тема, статья, вход/регистрация, лайк, закладка. Плюрализация/время ручные (Hermes-safe).
+  prebuild проверяет: targetSdk 36, usesCleartextTraffic=true, ACCESS_LOCAL_NETWORK отсутствует.
+- **Общий аккаунт**: закладка сайт→приложение и удаление приложение→сайт — проверено.
+- **Engine down/up**: лента heat=0 + поиск 503 с сообщением; восстановление ~12с.
+- **Demo**: пустая БД + недоступные фиды → 30 демо (6/тема) + баннер.
+- **scripts/**: start.ps1, smoke.ps1 (UTF-8 BOM). **docs/**: report.md (7 разделов),
+  architecture.png, screens/*.
 
-## Осталось
-- APK: нужен облачный билд EAS (логин Expo) — команда в README; локально нет JDK17+Android SDK.
-- Документы: README.md, docs/report.md, диаграмма архитектуры PNG.
+## Осталось (нужен пользователь)
+- **APK**: локально нет JDK17+Android SDK и подключённого телефона. Сборка — облаком Expo:
+  из mobile/ выполнить `npx eas-cli@latest build -p android --profile preview` (первый раз —
+  вход в Expo и ключ подписи). Положить результат в `release/polosa.apk`. Команда в README.
+- Проверка на реальном телефоне/эмуляторе (чек-лист в README/report) — не выполнена.
 
 ## Запуск
-- docker compose up --build  -> сайт :3000, API :8080, движок 127.0.0.1:8090
+docker compose up --build  →  сайт http://localhost:3000, API :8080, движок 127.0.0.1:8090
