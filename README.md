@@ -8,6 +8,33 @@
 
 ---
 
+## Как это выглядит
+
+**Сайт (десктоп, 1440 px)**
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>Лента</b><br><img src="docs/screens/web-1440-feed.png" alt="Лента сайта" width="440"></td>
+    <td width="50%" align="center"><b>Статья</b><br><img src="docs/screens/web-1440-article.png" alt="Панель статьи" width="440"></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><b>Поиск</b><br><img src="docs/screens/web-1440-search.png" alt="Поиск" width="440"></td>
+    <td width="50%" align="center"><b>Вход и регистрация</b><br><img src="docs/screens/web-1440-login.png" alt="Вход" width="440"></td>
+  </tr>
+</table>
+
+**Сайт (телефон, 390 px) и приложение (390 px)**
+
+<table>
+  <tr>
+    <td width="33%" align="center"><b>Сайт — лента</b><br><img src="docs/screens/web-390-feed.png" alt="Сайт на телефоне" width="230"></td>
+    <td width="33%" align="center"><b>Сайт — статья</b><br><img src="docs/screens/web-390-article.png" alt="Статья на телефоне" width="230"></td>
+    <td width="33%" align="center"><b>Приложение — лента</b><br><img src="docs/screens/mobile-feed.png" alt="Приложение" width="230"></td>
+  </tr>
+</table>
+
+---
+
 ## Что нужно установить
 
 | Компонент | Зачем | Проверка |
@@ -209,4 +236,3 @@ docker-compose.yml
 - **C++20**, `cpp-httplib` и `nlohmann/json` (оба заголовка лежат в `engine/third_party/`).
 - **React 19 + Vite 8**, шрифты `@fontsource-variable` (Sofia Sans Extra Condensed, Golos Text).
 - **Expo SDK 58 / React Native 0.88**, `expo-router`, `expo-secure-store`.
-
