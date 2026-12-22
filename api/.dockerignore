@@ -1,0 +1,8 @@
+*.db
+*.db-wal
+*.db-shm
+.git
+internal/*_test.go
+testdata
+Dockerfile
+.dockerignore

@@ -1,0 +1,45 @@
+services:
+  engine:
+    build: ./engine
+    container_name: polosa-engine
+    environment:
+      PORT: "8090"
+      HOST: "0.0.0.0"
+    ports:
+      - "127.0.0.1:8090:8090"   # engine is reachable only from the host, never from phones
+    restart: unless-stopped
+
+  api:
+    build: ./api
+    container_name: polosa-api
+    environment:
+      DB_PATH: /data/polosa.db
+      ENGINE_URL: http://engine:8090
+      FEEDS_PATH: /app/feeds.json
+      SEED_DIR: /app/seed
+      LISTEN: ":8080"
+    volumes:
+      - polosa-data:/data
+    ports:
+      - "8080:8080"
+    depends_on:
+      - engine
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+  web:
+    build: ./web
+    container_name: polosa-web
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  polosa-data:
