@@ -16,8 +16,7 @@ export default function Lead({ article, singleTopic, onOpen }: Props) {
   const cls = "lead-title" + (noPic ? " nopic" : "") + (long ? " long" : "");
 
   return (
-    <article className="lead" style={{ background: meta.bg, color: meta.fg }}>
-      <button className="lead-hit" aria-label={article.title}></button>
+    <article className="lead" style={{ background: meta.bg, color: meta.fg }} onClick={() => onOpen(article)}>
       {!noPic && (
         <div className="lead-media">
           <SafeImage src={article.image_url} alt="" ratio="16 / 9" onError={() => setNoPic(true)} />
@@ -26,7 +25,7 @@ export default function Lead({ article, singleTopic, onOpen }: Props) {
       <div className={"lead-body" + (noPic ? " nopic" : "")}>
         {!singleTopic && <span className="lead-topic">{meta.label}</span>}
         <h2 className={cls}>
-          <button className="headline-link" onClick={() => onOpen(article)}>{article.title}</button>
+          <button className="headline-link" onClick={(e) => { e.stopPropagation(); onOpen(article); }}>{article.title}</button>
         </h2>
         {article.summary && <p className="lead-summary">{article.summary}</p>}
         <div className="meta lead-meta">

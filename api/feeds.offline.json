@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "off1",
+    "topic": "tech",
+    "source": "Недоступный источник 1",
+    "url": "http://127.0.0.1:1/rss"
+  },
+  {
+    "slug": "off2",
+    "topic": "science",
+    "source": "Недоступный источник 2",
+    "url": "http://127.0.0.1:1/rss2"
+  },
+  {
+    "slug": "off3",
+    "topic": "world",
+    "source": "Недоступный источник 3",
+    "url": "http://127.0.0.1:1/rss3"
+  },
+  {
+    "slug": "off4",
+    "topic": "sport",
+    "source": "Недоступный источник 4",
+    "url": "http://127.0.0.1:1/rss4"
+  },
+  {
+    "slug": "off5",
+    "topic": "culture",
+    "source": "Недоступный источник 5",
+    "url": "http://127.0.0.1:1/rss5"
+  }
+]

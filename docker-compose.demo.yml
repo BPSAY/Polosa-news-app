@@ -1,0 +1,29 @@
+services:
+  engine:
+    build: ./engine
+    expose:
+      - "8090"
+
+  api:
+    build: ./api
+    environment:
+      DB_PATH: /data/demo.db
+      ENGINE_URL: http://engine:8090
+      FEEDS_PATH: /app/feeds.offline.json
+      SEED_DIR: /app/seed
+      LISTEN: ":8080"
+    volumes:
+      - ./api/feeds.offline.json:/app/feeds.offline.json:ro
+      - demo-data:/data
+    depends_on:
+      - engine
+
+  web:
+    build: ./web
+    ports:
+      - "3100:80"
+    depends_on:
+      - api
+
+volumes:
+  demo-data:
