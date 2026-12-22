@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "culture",
+    "title": "В Большом театре прошла премьера современного балета",
+    "summary": "Постановка объединила классическую хореографию и электронную музыку. Зрители высоко оценили новую работу труппы.",
+    "source": "Канобу",
+    "url": "https://demo.polosa.local/culture/1",
+    "image_url": "https://picsum.photos/seed/cult1/800/450",
+    "offset_minutes": 925
+  },
+  {
+    "topic": "culture",
+    "title": "Музей представил выставку русского авангарда",
+    "summary": "В экспозицию вошли более двухсот работ из частных собраний. Выставка продлится до конца весны.",
+    "source": "The Art Newspaper Russia",
+    "url": "https://demo.polosa.local/culture/2",
+    "image_url": "https://picsum.photos/seed/cult2/800/450",
+    "offset_minutes": 962
+  },
+  {
+    "topic": "culture",
+    "title": "Режиссёр снял фильм по культовому роману",
+    "summary": "Съёмки проходили в трёх городах. Премьера запланирована на осень, а трейлер уже набрал миллионы просмотров.",
+    "source": "Канобу",
+    "url": "https://demo.polosa.local/culture/3",
+    "image_url": "",
+    "offset_minutes": 999
+  },
+  {
+    "topic": "culture",
+    "title": "Аукцион установил рекорд на картину молодого художника",
+    "summary": "Полотно ушло с молотка за сумму, втрое превысившую эстимейт. Эксперты связывают ажиотаж с интересом к новым именам.",
+    "source": "The Art Newspaper Russia",
+    "url": "https://demo.polosa.local/culture/4",
+    "image_url": "https://picsum.photos/seed/cult4/800/450",
+    "offset_minutes": 1036
+  },
+  {
+    "topic": "culture",
+    "title": "Вышла новая книга популярного писателя",
+    "summary": "Роман продолжает цикл о путешественниках. Первый тираж раскупили за неделю.",
+    "source": "Канобу",
+    "url": "https://demo.polosa.local/culture/5",
+    "image_url": "https://picsum.photos/seed/cult5/800/450",
+    "offset_minutes": 1073
+  },
+  {
+    "topic": "culture",
+    "title": "Фестиваль уличного искусства собрал тысячи гостей",
+    "summary": "Художники со всей страны расписали стены в центре города. Фестиваль продлится всё лето.",
+    "source": "The Art Newspaper Russia",
+    "url": "https://demo.polosa.local/culture/6",
+    "image_url": "https://picsum.photos/seed/cult6/800/450",
+    "offset_minutes": 1110
+  }
+]

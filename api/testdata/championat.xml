@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+                                    <title>Чемпионат.com</title>
+                <description>Новости спорта, статистика и онлайн-трансляции на Чемпионат.com</description>
+                        <link>https://www.championat.com</link>
+            <language>ru</language>
+            <image>
+                <url>https://st.championat.com/i/rss-logo.png</url>
+                <title>Чемпионат.com</title>
+                <link>https://www.championat.com</link>
+            </image>
+            <atom:link rel="self" href="http://api.championat.com/export/rss/brief/?type=news"/>
+                            <atom:link rel="next" href="http://api.championat.com/export/rss/brief/?type=news&amp;cursor=6b2a4a253aacb57fe104b2c4"/>
+                                        <item >
+                                                            <guid>https://www.championat.com/auto/news-6750344-stalo-izvestno-kakuyu-summu-poluchit-vassyor-za-uhod-iz-ferrari.html</guid>
+                                            <title>Стало известно, какую сумму получит Вассёр за уход из «Феррари»</title>
+                                            <link>https://www.championat.com/auto/news-6750344-stalo-izvestno-kakuyu-summu-poluchit-vassyor-za-uhod-iz-ferrari.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:57:00 +0300</pubDate>
+                                            <description>Французский журналист Марк Лимаше, автор ежегодника Business Book GP, рассказал о компенсации, которую получит его соотечественник Фредерик Вассёр после того, как ушёл с должности руководителя команды Формулы-1 «Феррари».</description>
+                                <author>Павел Пикунов</author>
+                                                        <category>Авто</category>
+                                    <category domain="sections">Формула-1</category>
+                                    <category domain="tags">Феррари</category><category domain="tags">Фредерик Вассёр</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/e/w/stalo-izvestno-kakuyu-summu-poluchit-vassyor-za-uhod-iz-ferrari_17979370121390247264.jpg"
+                length="120876"
+                type="image/jpeg"
+                                source="Ferrari"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/figureskating/news-6750306-v-etom-godu-nikto-ne-priglashal-figurist-lev-lazarev-o-novogodnih-shou.html</guid>
+                                            <title>«В этом году никто не приглашал». Фигурист Лев Лазарев — о новогодних шоу</title>
+                                            <link>https://www.championat.com/figureskating/news-6750306-v-etom-godu-nikto-ne-priglashal-figurist-lev-lazarev-o-novogodnih-shou.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:55:04 +0300</pubDate>
+                                            <description>Победитель юниорского финала Гран-при ISU, 17-летний российский фигурист Лев Лазарев рассказал, что в этом году он не выступает в новогодних ледовых шоу, а также поделился ближайшими планами.</description>
+                                <author>Анастасия Матросова</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Чемпионат России</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">Лев Лазарев</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/o/v/v-etom-godu-nikto-ne-priglashal-figurist-lev-lazarev-o-novogodnih-shou_1797936089551800786.jpg"
+                length="67513"
+                type="image/jpeg"
+                                source="РИА Новости"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/figureskating/news-6750366-eto-bylo-neveroyatno-lazarev-opublikoval-post-po-itogam-chempionata-rossii-2027.html</guid>
+                                            <title>«Это было невероятно». Лазарев опубликовал пост по итогам чемпионата России — 2027</title>
+                                            <link>https://www.championat.com/figureskating/news-6750366-eto-bylo-neveroyatno-lazarev-opublikoval-post-po-itogam-chempionata-rossii-2027.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:53:11 +0300</pubDate>
+                                            <description>Победитель юниорского финала Гран-при ISU, 17-летний российский фигурист Лев Лазарев опубликовал пост по итогам чемпионата России — 2027.</description>
+                                <author>Мария Шаврикова</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Чемпионат России</category>
+                                    <category domain="tags">Лев Лазарев</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/w/m/eto-bylo-neveroyatno-lazarev-opublikoval-post-po-itogam-chempionata-rossii-2027_1797936782246152614.jpg"
+                length="103906"
+                type="image/jpeg"
+                                source="РИА Новости"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/boxing/news-6750364-peddi-pimblett-kogda-zavershu-kareru-budu-est-vsyo-podryad-u-menya-budet-zhutkij-diabet.html</guid>
+                                            <title>Пэдди Пимблетт: когда завершу карьеру, буду есть всё подряд. У меня будет жуткий диабет</title>
+                                            <link>https://www.championat.com/boxing/news-6750364-peddi-pimblett-kogda-zavershu-kareru-budu-est-vsyo-podryad-u-menya-budet-zhutkij-diabet.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:51:08 +0300</pubDate>
+                                            <description>Бывший претендент на пояс временного чемпиона UFC в лёгком весе английский боец Пэдди Пимблетт раскрыл свои специфические планы на завершение карьеры.</description>
+                                <author>Яна Метлёва</author>
+                                                        <category>Бокс/ММА</category>
+                                    <category domain="sections">UFC</category>
+                                    <category domain="tags">Пэдди Пимблетт</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/r/o/peddi-pimblett-kogda-zavershu-kareru-budu-est-vsyo-podryad-u-menya-budet-zhutkij-diabet_1797936659272421938.jpg"
+                length="85314"
+                type="image/jpeg"
+                                source="Lewis Storey/Getty Images"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750360-yuventus-nameren-usilit-sostav-zaschitnikom-iz-marselya-v-yanvare-gds.html</guid>
+                                            <title>«Ювентус» намерен усилить состав защитником из «Марселя» в январе — GdS</title>
+                                            <link>https://www.championat.com/football/news-6750360-yuventus-nameren-usilit-sostav-zaschitnikom-iz-marselya-v-yanvare-gds.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:49:13 +0300</pubDate>
+                                            <description>«Ювентус» проявляет интерес к крайнему защитнику «Марселя» Эмерсону Палмьери.</description>
+                                <author>Дмитрий Тучков</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">Италия</category>
+                            <category domain="sections">Франция</category>
+                                    <category domain="tags">Трансферы</category><category domain="tags">ФК Ювентус</category><category domain="tags">ФК Марсель</category><category domain="tags">Эмерсон Палмьери дос Сантос</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/e/d/yuventus-nameren-usilit-sostav-zaschitnikom-iz-marselya-v-yanvare-gds_17979365521743926319.jpg"
+                length="104240"
+                type="image/jpeg"
+                                source="MARTIN ALEX/IMAGO/ТАСС"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/cybersport/news-6750352-poyavilis-pervye-detali-prikvela-seriala-ukrytie-pro-myatezhnoe-ukrytie-40.html</guid>
+                                            <title>Появились первые детали приквела сериала «Укрытие» про мятежное Укрытие 40</title>
+                                            <link>https://www.championat.com/cybersport/news-6750352-poyavilis-pervye-detali-prikvela-seriala-ukrytie-pro-myatezhnoe-ukrytie-40.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:47:11 +0300</pubDate>
+                                            <description>В начале сентября стало известно, что компания Apple работает над новым проектом по вселенной сериала «Укрытие».</description>
+                                <author>Игорь Любавин</author>
+                                                        <category>Чемп.Play</category>
+                                    <category domain="sections">Кино и сериалы</category>
+                                    <category domain="tags">Сериалы</category><category domain="tags">Apple</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/o/s/poyavilis-pervye-detali-prikvela-seriala-ukrytie-pro-myatezhnoe-ukrytie-40_17979364231073309772.jpg"
+                length="99314"
+                type="image/jpeg"
+                                source="Apple"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/skiing/news-6750362-kubok-rossii-po-lyzhnym-gonkam-2026-2027-rezultaty-sorevnovanij-na-22-dekabrya.html</guid>
+                                            <title>Кубок России по лыжным гонкам — 2026/2027: результаты соревнований на 22 декабря</title>
+                                            <link>https://www.championat.com/skiing/news-6750362-kubok-rossii-po-lyzhnym-gonkam-2026-2027-rezultaty-sorevnovanij-na-22-dekabrya.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:46:53 +0300</pubDate>
+                                            <description>Сегодня, 22 декабря, в Ижевске завершился четвёртый этап Кубка России — 2026/2027 по лыжным гонкам.</description>
+                                <author>Екатерина Мищерикова</author>
+                                                        <category>Лыжи</category>
+                                    <category domain="sections">Кубок России</category>
+                                    <category domain="tags">Алексей Червоткин</category><category domain="tags">Сергей Ардашев</category><category domain="tags">Елизавета Бекишева (Пантрина)</category><category domain="tags">Лидия Горбунова</category><category domain="tags">Илья Порошкин</category><category domain="tags">Руслана Дьякова</category>        <category domain="content_type">news</category>
+                                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750334-glava-fnl-izmajlov-vyskazalsya-o-sisteme-stykovyh-matchej-za-vyhod-v-rpl.html</guid>
+                                            <title>Глава ФНЛ Измайлов высказался о системе стыковых матчей за выход в РПЛ</title>
+                                            <link>https://www.championat.com/football/news-6750334-glava-fnl-izmajlov-vyskazalsya-o-sisteme-stykovyh-matchej-za-vyhod-v-rpl.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:45:21 +0300</pubDate>
+                                            <description>Президент Футбольной национальной лиги (ФНЛ) Наиль Измайлов высказался о системе стыковых матчей за право выхода в Альфа-Банк РПЛ из Лиги Pari (Первой лиги).</description>
+                                <author>Владимир Четверик</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">РПЛ</category>
+                            <category domain="sections">Первая лига</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">Наиль Измайлов</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/e/l/glava-fnl-izmajlov-vyskazals.jpg"
+                length="110957"
+                type="image/jpeg"
+                                source="Сахарова Алёна, «Чемпионат»"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/boxing/news-6750356-my-sibiryaki-eto-chto-to-drugoe-pyotr-yan-pozdravil-malyhina-s-pobedoj-nad-volkovym.html</guid>
+                                            <title>«Мы, сибиряки, — это что-то другое!» Пётр Ян поздравил Малыхина с победой над Волковым</title>
+                                            <link>https://www.championat.com/boxing/news-6750356-my-sibiryaki-eto-chto-to-drugoe-pyotr-yan-pozdravil-malyhina-s-pobedoj-nad-volkovym.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:42:43 +0300</pubDate>
+                                            <description>33-летний действующий обладатель чемпионского титула UFC в легчайшем весе (до 61 кг) россиянин Пётр Ян поздравил бывшего чемпиона One Championship в трёх весовых категориях россиянина Анатолия Малыхина с победой над вторым номером рейтинга UFC в тяжёлом весе соотечественником Александром Волковым в схватке по правилам No-Gi джиу-джитсу на турнире ACBJJ 24.</description>
+                                <author>Яна Метлёва</author>
+                                                        <category>Бокс/ММА</category>
+                                    <category domain="sections">UFC</category>
+                                    <category domain="tags">Фото</category><category domain="tags">Пётр Ян</category><category domain="tags">Александр Волков — MMA</category><category domain="tags">Анатолий Малыхин</category>        <category domain="content_type">news</category>
+                                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/basketball/news-6750348-ivanovich-otvetil-chto-obyazan-pokazat-zenit-v-matche-s-dinamo-posle-porazheniya-ot-loko.html</guid>
+                                            <title>Иванович ответил, что обязан показать «Зенит» в матче с «Динамо» после поражения от «Локо»</title>
+                                            <link>https://www.championat.com/basketball/news-6750348-ivanovich-otvetil-chto-obyazan-pokazat-zenit-v-matche-s-dinamo-posle-porazheniya-ot-loko.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:41:04 +0300</pubDate>
+                                            <description>Главный тренер команды Единой лиги ВТБ «Зенит» Душко Иванович высказался в преддверии матча регулярного чемпионата сезона-2026/2027 c «Динамо» Владивосток.</description>
+                                <author>Павел Пикунов</author>
+                                                        <category>Баскетбол</category>
+                                    <category domain="sections">Единая лига</category>
+                                    <category domain="tags">БК Зенит</category><category domain="tags">Душко Иванович</category><category domain="tags">БК Динамо Владивосток</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/x/x/ivanovich-otvetil-chto-obyazan-pokazat-zenit-v-matche-s-dinamo-posle-porazheniya-ot-loko_17979359541301696060.jpg"
+                length="118920"
+                type="image/jpeg"
+                                source="Единая лига ВТБ"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/hockey/news-6750342-rosneft-pozdravila-hokkejnyj-klub-cska-s-80-letiem.html</guid>
+                                            <title>«Роснефть» поздравила хоккейный клуб ЦСКА с 80-летием</title>
+                                            <link>https://www.championat.com/hockey/news-6750342-rosneft-pozdravila-hokkejnyj-klub-cska-s-80-letiem.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:40:04 +0300</pubDate>
+                                            <description>К юбилею ЦСКА «Роснефть» организовала фотовыставку «80 лет побед!» Хоккейный клуб ЦСКА 22 декабря отмечает 80-летие.</description>
+                                <author>Антон Некрасов</author>
+                                                        <category>Хоккей</category>
+                                    <category domain="sections">КХЛ</category>
+                                    <category domain="tags">ХК ЦСКА</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/i/q/rosneft-pozdravila-hokkejnyj.jpg"
+                length="195598"
+                type="image/jpeg"
+                                source="Голубович Дмитрий, «Чемпионат»"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/figureskating/news-6750278-chempion-rossii-lev-lazarev-rasskazal-kak-mama-rabotaet-nad-sozdaniem-ego-kostyumov.html</guid>
+                                            <title>Чемпион России Лев Лазарев рассказал, как мама работает над созданием его костюмов</title>
+                                            <link>https://www.championat.com/figureskating/news-6750278-chempion-rossii-lev-lazarev-rasskazal-kak-mama-rabotaet-nad-sozdaniem-ego-kostyumov.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:35:04 +0300</pubDate>
+                                            <description>Победитель юниорского финала Гран-при ISU, 17-летний фигурист Лев Лазарев рассказал, как мама работает над созданием его костюмов.</description>
+                                <author>Анастасия Матросова</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Чемпионат России</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">Лев Лазарев</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/h/z/chempion-rossii-lev-lazarev-rasskazal-kak-mama-rabotaet-nad-sozdaniem-ego-kostyumov_17979325971570982822.jpg"
+                length="97134"
+                type="image/jpeg"
+                                source="РИА Новости"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/figureskating/news-6750328-stal-izvesten-sostav-sbornoj-francii-na-chempionat-evropy-2027-po-figurnomu-kataniyu.html</guid>
+                                            <title>Стал известен состав сборной Франции на чемпионат Европы — 2027 по фигурному катанию</title>
+                                            <link>https://www.championat.com/figureskating/news-6750328-stal-izvesten-sostav-sbornoj-francii-na-chempionat-evropy-2027-po-figurnomu-kataniyu.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:32:59 +0300</pubDate>
+                                            <description>Французская федерация ледовых видов спорта объявила состав сборной на чемпионат Европы — 2027 по фигурному катанию, который пройдёт с 27 по 31 января в Лозанне, Швейцария.</description>
+                                <author>Мария Шаврикова</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Чемпионат Европы</category>
+                                    <category domain="tags">Гийом Сизерон</category><category domain="tags">Адам Сяо Хим Фа</category><category domain="tags">Лоранс Фурнье-Бодри</category><category domain="tags">Кевин Эймоз</category>        <category domain="content_type">news</category>
+                                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/cybersport/news-6750332-serial-ohotniki-za-prizrakom-2-sezon-2027-data-vyhoda-kogda-vyjdet-tizer-syuzhet.html</guid>
+                                            <title>Второй сезон сериала «Охотники за призраком» стартует 15 января — тизер</title>
+                                            <link>https://www.championat.com/cybersport/news-6750332-serial-ohotniki-za-prizrakom-2-sezon-2027-data-vyhoda-kogda-vyjdet-tizer-syuzhet.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:31:35 +0300</pubDate>
+                                            <description>Онлайн-кинотеатр Okko представил тизер второго сезона мистического сериала «Охотники за призраком».</description>
+                                <author>Игорь Любавин</author>
+                                                        <category>Чемп.Play</category>
+                                    <category domain="sections">Кино и сериалы</category>
+                                    <category domain="tags">Сериалы</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/h/o/vtoroj-sezon-seriala-ohotniki-za-prizrakom-startuet-15-yanvarya-tizer_1797935491728092459.jpg"
+                length="248079"
+                type="image/jpeg"
+                                source="Okko"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750324-flik-poprosil-barselonu-sdelat-vsyo-vozmozhnoe-dlya-pokupki-igroka-siti-el-nacional.html</guid>
+                                            <title>Флик попросил «Барселону» сделать «всё возможное» для покупки игрока «Сити» — El Nacional</title>
+                                            <link>https://www.championat.com/football/news-6750324-flik-poprosil-barselonu-sdelat-vsyo-vozmozhnoe-dlya-pokupki-igroka-siti-el-nacional.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:31:12 +0300</pubDate>
+                                            <description>Главный тренер «Барселоны» Ханс-Дитер Флик попросил спортивного директора Деку сделать «всё возможное», чтобы центральный защитник «Манчестер Сити» Йошко Гвардиол перешёл в каталонский клуб по окончании сезона.</description>
+                                <author>Дмитрий Тучков</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">Испания</category>
+                                    <category domain="tags">Трансферы</category><category domain="tags">ФК Барселона</category><category domain="tags">ФК Манчестер Сити</category><category domain="tags">Ханс-Дитер Флик</category><category domain="tags">Йошко Гвардиол</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/j/i/flik-poprosil-barselonu-sdelat-vsyo-vozmozhnoe-dlya-pokupki-igroka-siti-el-nacional_1797935463227036249.jpg"
+                length="120853"
+                type="image/jpeg"
+                                source="Getty Images"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750340-dinamo-predlozhilo-eur-15-3-mln-za-igroka-crveny-zvezdy-kostova.html</guid>
+                                            <title>«Динамо» предложило € 15+3 млн за игрока «Црвены Звезды» Костова</title>
+                                            <link>https://www.championat.com/football/news-6750340-dinamo-predlozhilo-eur-15-3-mln-za-igroka-crveny-zvezdy-kostova.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:30:11 +0300</pubDate>
+                                            <description>Московское «Динамо» предложило € 15+3 млн за полузащитника «Црвены Звезды» Василие Костова.</description>
+                                <author>Андрей Панков</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">РПЛ</category>
+                            <category domain="sections">Прочие</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">Трансферы</category><category domain="tags">ФК Динамо Москва</category><category domain="tags">ФК Црвена Звезда</category>        <category domain="content_type">news</category>
+    <category domain="content_importance">breaking</category>                                            <enclosure
+                url="https://img.championat.com/news/big/g/w/dinamo-predlozhilo-eur-15-3-mln-za-igroka-crveny-zvezdy-kostova_179793585221537613.jpg"
+                length="139558"
+                type="image/jpeg"
+                                source="Getty Images"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750314-valerij-nepomnyaschij-o-cska-po-kakim-kriteriyam-rabotodateli-vybirayut-novogo-trenera.html</guid>
+                                            <title>Валерий Непомнящий — о ЦСКА: по каким критериям работодатели выбирают нового тренера?</title>
+                                            <link>https://www.championat.com/football/news-6750314-valerij-nepomnyaschij-o-cska-po-kakim-kriteriyam-rabotodateli-vybirayut-novogo-trenera.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:30:05 +0300</pubDate>
+                                            <description>Известный отечественный тренер Валерий Непомнящий высказался о тренерском вопросе в московском ПФК ЦСКА.</description>
+                                <author>Владислав Круглов</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">РПЛ</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">ПФК ЦСКА</category><category domain="tags">Валерий Непомнящий</category>        <category domain="content_type">news</category>
+                                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/hockey/news-6750318-forvard-salavata-madzho-poteryal-3-mln-rublej-stav-zhertvoj-moshennikov-istochnik.html</guid>
+                                            <title>Форвард «Салавата» Маджо потерял 3 млн рублей, став жертвой мошенников — источник</title>
+                                            <link>https://www.championat.com/hockey/news-6750318-forvard-salavata-madzho-poteryal-3-mln-rublej-stav-zhertvoj-moshennikov-istochnik.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:30:05 +0300</pubDate>
+                                            <description>Канадский нападающий «Салавата Юлаева» Мэттью Маджио стал жертвой мошенников.</description>
+                                <author>Антон Некрасов</author>
+                                                        <category>Хоккей</category>
+                                    <category domain="sections">КХЛ</category>
+                                    <category domain="tags">ХК Салават Юлаев</category><category domain="tags">Мэттью Маджио</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/h/p/forvard-salavata-madzho-poteryal-3-mln-rublej-stav-zhertvoj-moshennikov-istochnik_1797934864699415524.jpg"
+                length="151649"
+                type="image/jpeg"
+                                source="hcsalavat.ru"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/lifestyle/news-6735346-nevrolog-obyasnil-kak-suhoj-vozduh-v-spalne-vliyaet-na-son.html</guid>
+                                            <title>Невролог объяснил, как сухой воздух в спальне влияет на сон</title>
+                                            <link>https://www.championat.com/lifestyle/news-6735346-nevrolog-obyasnil-kak-suhoj-vozduh-v-spalne-vliyaet-na-son.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:30:04 +0300</pubDate>
+                                            <description>Уровень влажности может существенно влиять на сон.</description>
+                                <author>Софья Бычкова</author>
+                                                        <category>Lifestyle</category>
+                                    <category domain="sections">Здоровье</category>
+                                    <category domain="tags">Здоровье</category><category domain="tags">Теперь вы знаете</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/t/f/suhoj-vozduh-i-son_1796947436937380499.jpg"
+                length="61896"
+                type="image/jpeg"
+                description="Сухой воздух и сон"                source="AndreyPopov/istockphoto.com"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/skiing/news-6750304-aleksej-chervotkin-vyigral-individualnuyu-gonku-na-20-km-na-etape-kubka-rossii-v-izhevske.html</guid>
+                                            <title>Алексей Червоткин выиграл индивидуальную гонку на 20 км на этапе Кубка России в Ижевске</title>
+                                            <link>https://www.championat.com/skiing/news-6750304-aleksej-chervotkin-vyigral-individualnuyu-gonku-na-20-km-na-etape-kubka-rossii-v-izhevske.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:25:26 +0300</pubDate>
+                                            <description>Российский лыжник Алексей Червоткин выиграл индивидуальную гонку на 20 км классическим ходом на этапе ФосАгро Кубка России — 2026/2027 в Ижевске.</description>
+                                <author>Екатерина Мищерикова</author>
+                                                        <category>Лыжи</category>
+                                    <category domain="sections">Кубок России</category>
+                                    <category domain="tags">Алексей Червоткин</category><category domain="tags">Сергей Ардашев</category><category domain="tags">Илья Порошкин</category>        <category domain="content_type">news</category>
+    <category domain="content_importance">breaking</category>                                            <enclosure
+                url="https://img.championat.com/news/big/i/h/aleksej-chervotkin-vyigral-individualnuyu-gonku-na-20-km-na-etape-kubka-rossii-v-izhevske_1797935126545749005.jpg"
+                length="138269"
+                type="image/jpeg"
+                                source="ФЛГР"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750326-futbolnaya-aksioma-orlov-dal-sovet-cska.html</guid>
+                                            <title>«Футбольная аксиома». Орлов дал совет ЦСКА</title>
+                                            <link>https://www.championat.com/football/news-6750326-futbolnaya-aksioma-orlov-dal-sovet-cska.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:25:25 +0300</pubDate>
+                                            <description>Известный комментатор Геннадий Орлов дал совет московскому ПФК ЦСКА.</description>
+                                <author>Максим Хрущ</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">РПЛ</category>
+                                    <category domain="tags">ПФК ЦСКА</category><category domain="tags">Геннадий Орлов</category><category domain="tags">Мойзес</category><category domain="tags">Милан Гаич</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/u/q/futbolnaya-aksioma-orlov-dal.jpg"
+                length="92114"
+                type="image/jpeg"
+                                source="Голубович Дмитрий, «Чемпионат»"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/cybersport/news-6750322-tina-kandelaki-posovetovala-poradovat-detej-pohodom-v-kino-na-zimu-v-prostokvashino.html</guid>
+                                            <title>Тина Канделаки посоветовала порадовать детей походом в кино на «Зиму в Простоквашино»</title>
+                                            <link>https://www.championat.com/cybersport/news-6750322-tina-kandelaki-posovetovala-poradovat-detej-pohodom-v-kino-na-zimu-v-prostokvashino.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:23:19 +0300</pubDate>
+                                            <description>Продюсер, заместитель генерального директора «Газпром-Медиа Холдинга» и директор телеканала «ТНТ» Тина Канделаки рассказала в интервью «БК Медиа» о зимних премьерах в российских кинотеатрах.</description>
+                                <author>Анатолий Лукманов</author>
+                                                        <category>Чемп.Play</category>
+                                    <category domain="sections">Кино и сериалы</category>
+                                    <category domain="tags">Кино</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/t/a/tina-kandelaki-posovetovala-poradovat-detej-pohodom-v-kino-na-zimu-v-prostokvashino_1797934991106773651.jpg"
+                length="152764"
+                type="image/jpeg"
+                                source="«Атмосфера кино»"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750316-degtyaryov-oboznachil-plyusy-uzhestocheniya-limita-na-legionerov-v-rpl.html</guid>
+                                            <title>Дегтярёв обозначил плюсы ужесточения лимита на легионеров в РПЛ</title>
+                                            <link>https://www.championat.com/football/news-6750316-degtyaryov-oboznachil-plyusy-uzhestocheniya-limita-na-legionerov-v-rpl.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:18:39 +0300</pubDate>
+                                            <description>Министр спорта РФ, председатель Олимпийского комитета России (ОКР) Михаил Дегтярёв обозначил плюсы ужесточения лимита на легионеров в Альфа-Банк Российской Премьер-Лиге.</description>
+                                <author>Евгений Дрижук</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">РПЛ</category>
+                                    <category domain="tags">Лимит на легионеров</category><category domain="tags">Михаил Дегтярёв</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/t/r/degtyaryov-oboznachil-plyusy.jpg"
+                length="97390"
+                type="image/jpeg"
+                                source="Голубович Дмитрий, «Чемпионат»"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/cybersport/news-6750308-hudshie-igry-2026-goda-ot-metacritic-v-spisok-popal-remaster-shreka-2.html</guid>
+                                            <title>Худшие игры 2026 года от Metacritic — в список попал ремастер «Шрека 2»</title>
+                                            <link>https://www.championat.com/cybersport/news-6750308-hudshie-igry-2026-goda-ot-metacritic-v-spisok-popal-remaster-shreka-2.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:17:34 +0300</pubDate>
+                                            <description>Популярный агрегатор Metacritic продолжает подводить итоги 2026 года.</description>
+                                <author>Игорь Любавин</author>
+                                                        <category>Чемп.Play</category>
+                                    <category domain="sections">Игры</category>
+                                <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/n/m/hudshie-igry-2026-goda-ot-metacritic-v-spisok-popal-remaster-shreka-2_17979346471785557589.jpg"
+                length="152893"
+                type="image/jpeg"
+                                source="Aspyr"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/auto/news-6750310-piastri-ne-stroyu-illyuzij-chto-mashina-2027-go-volshebnym-obrazom-reshit-moi-problemy.html</guid>
+                                            <title>Пиастри: не строю иллюзий, что машина 2027-го волшебным образом решит мои проблемы</title>
+                                            <link>https://www.championat.com/auto/news-6750310-piastri-ne-stroyu-illyuzij-chto-mashina-2027-go-volshebnym-obrazom-reshit-moi-problemy.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:16:33 +0300</pubDate>
+                                            <description>Австралийский гонщик Формулы-1 Оскар Пиастри («Макларен») высказался о сезоне-2027 после проблем в 2026-м.</description>
+                                <author>Павел Пикунов</author>
+                                                        <category>Авто</category>
+                                    <category domain="sections">Формула-1</category>
+                                    <category domain="tags">Макларен</category><category domain="tags">технический регламент Формулы-1</category><category domain="tags">Оскар Пиастри</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/h/j/piastri-ne-stroyu-illyuzij-chto-mashina-2027-go-volshebnym-obrazom-reshit-moi-problemy_17979345841397055878.jpg"
+                length="123864"
+                type="image/jpeg"
+                                source="Getty Images"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750300-poka-est-problemy-prezident-fnl-rasskazal-chego-ne-hvataet-stadionu-torpedo.html</guid>
+                                            <title>«Пока есть проблемы». Президент ФНЛ рассказал, чего не хватает стадиону «Торпедо»</title>
+                                            <link>https://www.championat.com/football/news-6750300-poka-est-problemy-prezident-fnl-rasskazal-chego-ne-hvataet-stadionu-torpedo.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:15:05 +0300</pubDate>
+                                            <description>Президент Футбольной национальной лиги (ФНЛ) Наиль Измайлов рассказал, чего не хватает стадиону «Торпедо».</description>
+                                <author>Владимир Четверик</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">Первая лига</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">ФК Торпедо Москва</category><category domain="tags">Наиль Измайлов</category>        <category domain="content_type">news</category>
+                                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/hockey/news-6750298-nikto-nikakie-mosty-ne-szhigaet-teksler-o-vozmozhnom-vozvraschenii-kuznecova-v-traktor.html</guid>
+                                            <title>«Никто никакие мосты не сжигает». Текслер — о возможном возвращении Кузнецова в «Трактор»</title>
+                                            <link>https://www.championat.com/hockey/news-6750298-nikto-nikakie-mosty-ne-szhigaet-teksler-o-vozmozhnom-vozvraschenii-kuznecova-v-traktor.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:12:04 +0300</pubDate>
+                                            <description>Губернатор Челябинской области Алексей Текслер допустил возвращение форварда Евгения Кузнецова в «Трактор».</description>
+                                <author>Антон Некрасов</author>
+                                                        <category>Хоккей</category>
+                                    <category domain="sections">КХЛ</category>
+                                    <category domain="tags">ХК Трактор</category><category domain="tags">Евгений Кузнецов — хоккей</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/c/j/nikto-nikakie-mosty-ne-szhig.jpg"
+                length="143432"
+                type="image/jpeg"
+                                source="Чистова Катерина, «Чемпионат»"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/basketball/news-6750302-da-ya-chasto-delayu-step-beki-luka-donchich-podshutil-nad-zhurnalistami-na-press-konferencii.html</guid>
+                                            <title>«Да, я часто делаю степ-бэки». Лука Дончич подшутил над журналистами на пресс-конференции</title>
+                                            <link>https://www.championat.com/basketball/news-6750302-da-ya-chasto-delayu-step-beki-luka-donchich-podshutil-nad-zhurnalistami-na-press-konferencii.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:11:17 +0300</pubDate>
+                                            <description>27-летний словенский разыгрывающий «Лос-Анджелес Лейкерс» Лука Дончич пошутил на пресс-конференции после победы своей команды в домашнем матче с «Индианой Пэйсерс».</description>
+                                <author>Яна Метлёва</author>
+                                                        <category>Баскетбол</category>
+                                    <category domain="sections">НБА</category>
+                                    <category domain="tags">Лос-Анджелес Лейкерс</category><category domain="tags">Индиана Пэйсерс</category><category domain="tags">Лука Дончич</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/a/y/da-ya-chasto-delayu-step-beki-luka-donchich-podshutil-nad-zhurnalistami-na-press-konferenc_17979343551920907723.jpg"
+                length="105252"
+                type="image/jpeg"
+                                source="Getty Images"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/football/news-6750288-yuventus-i-napoli-mogut-proizvesti-obmen-futbolistami-v-yanvare-tuttosport.html</guid>
+                                            <title>«Ювентус» и «Наполи» могут произвести обмен футболистами в январе — Tuttosport</title>
+                                            <link>https://www.championat.com/football/news-6750288-yuventus-i-napoli-mogut-proizvesti-obmen-futbolistami-v-yanvare-tuttosport.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:11:03 +0300</pubDate>
+                                            <description>«Ювентус» продолжает проявлять интерес к защитнику «Наполи» Матиасу Оливере, в то время как неаполитанцы нацелены на защитника туринской команды Федерико Гатти.</description>
+                                <author>Дмитрий Тучков</author>
+                                                        <category>Футбол</category>
+                                    <category domain="sections">Италия</category>
+                                    <category domain="tags">Трансферы</category><category domain="tags">ФК Ювентус</category><category domain="tags">ФК Наполи</category><category domain="tags">Федерико Гатти</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/w/u/yuventus-i-napoli-mogut-proizvesti-obmen-futbolistami-v-yanvare-tuttosport_1797934255229601256.jpg"
+                length="148798"
+                type="image/jpeg"
+                                source="Yu Chun Christopher Wong/Getty Images"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/figureskating/news-6750250-chempion-rossii-lazarev-teper-v-moej-programme-prisutstvuyut-ne-tolko-pryzhki.html</guid>
+                                            <title>Чемпион России Лазарев: теперь в моей программе присутствуют не только прыжки</title>
+                                            <link>https://www.championat.com/figureskating/news-6750250-chempion-rossii-lazarev-teper-v-moej-programme-prisutstvuyut-ne-tolko-pryzhki.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:10:04 +0300</pubDate>
+                                            <description>Победитель юниорского финала Гран-при ISU, 17-летний российский фигурист Лев Лазарев заявил, что в его катании появилось больше в уверенности.</description>
+                                <author>Анастасия Матросова</author>
+                                                        <category>Фигурное катание</category>
+                                    <category domain="sections">Чемпионат России</category>
+                                    <category domain="tags">Эксклюзив</category><category domain="tags">Лев Лазарев</category>        <category domain="content_type">news</category>
+                                                <enclosure
+                url="https://img.championat.com/news/big/b/n/chempion-rossii-lazarev-teper-v-moej-programme-prisutstvuyut-ne-tolko-pryzhki_17979309432023643989.jpg"
+                length="103906"
+                type="image/jpeg"
+                                source="РИА Новости"
+                width="1350" height="900"
+            />
+                                                            </item>
+                    <item >
+                                                            <guid>https://www.championat.com/bets/news-6750100-inter-lacio-stavki-i-koefficienty-na-match-za-superkubok-italii.html</guid>
+                                            <title>«Интер» — «Лацио»: ставки и коэффициенты на матч за Суперкубок Италии</title>
+                                            <link>https://www.championat.com/bets/news-6750100-inter-lacio-stavki-i-koefficienty-na-match-za-superkubok-italii.html</link>
+                                                                <pubDate>Tue, 22 Dec 2026 13:00:05 +0300</pubDate>
+                                            <description>22 декабря состоится финальный матч Суперкубка Италии, в котором сыграют миланский «Интер» и римский «Лацио».</description>
+                                <author>Пётр Кондаков</author>
+                                                        <category>Ставки</category>
+                                    <category domain="sections">Прогнозы</category>
+                            <category domain="sections">База знаний</category>
+                                    <category domain="tags">ФК Интер</category><category domain="tags">ФК Лацио</category>        <category domain="content_type">news</category>
+                                                                            </item>
+            </channel>
+</rss>

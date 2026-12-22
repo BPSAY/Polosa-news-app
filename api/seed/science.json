@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "science",
+    "title": "Астрономы нашли признаки воды в атмосфере экзопланеты",
+    "summary": "Спектральный анализ показал следы водяного пара у планеты размером с Землю. Открытие сделано с помощью нового космического телескопа.",
+    "source": "Naked Science",
+    "url": "https://demo.polosa.local/science/1",
+    "image_url": "https://picsum.photos/seed/sci1/800/450",
+    "offset_minutes": 259
+  },
+  {
+    "topic": "science",
+    "title": "Учёные замедлили старение клеток в эксперименте",
+    "summary": "Методика воздействия на митохондрии продлила жизнь лабораторных животных на четверть. Исследователи подчёркивают, что до применения на людях далеко.",
+    "source": "Наука ТВ",
+    "url": "https://demo.polosa.local/science/2",
+    "image_url": "https://picsum.photos/seed/sci2/800/450",
+    "offset_minutes": 296
+  },
+  {
+    "topic": "science",
+    "title": "Глубоководная экспедиция открыла новый вид рыб",
+    "summary": "На глубине четырёх километров биологи обнаружили рыбу, приспособленную к полной темноте. Вид описан в научной статье.",
+    "source": "Naked Science",
+    "url": "https://demo.polosa.local/science/3",
+    "image_url": "",
+    "offset_minutes": 333
+  },
+  {
+    "topic": "science",
+    "title": "Математики упростили доказательство старой гипотезы",
+    "summary": "Новая работа сократила доказательство гипотезы с сотни страниц до двадцати. Коллеги называют результат элегантным.",
+    "source": "Наука ТВ",
+    "url": "https://demo.polosa.local/science/4",
+    "image_url": "https://picsum.photos/seed/sci4/800/450",
+    "offset_minutes": 370
+  },
+  {
+    "topic": "science",
+    "title": "Первая в мире батарея на морской воде прошла испытания",
+    "summary": "Прототип накопителя энергии на солёной воде выдержал десять тысяч циклов зарядки. Технология может удешевить хранение энергии.",
+    "source": "Naked Science",
+    "url": "https://demo.polosa.local/science/5",
+    "image_url": "https://picsum.photos/seed/sci5/800/450",
+    "offset_minutes": 407
+  },
+  {
+    "topic": "science",
+    "title": "Палеонтологи восстановили облик древнего хищника",
+    "summary": "По фрагментам скелета реконструирован облик динозавра, жившего сто миллионов лет назад. Модель покажут в музее.",
+    "source": "Наука ТВ",
+    "url": "https://demo.polosa.local/science/6",
+    "image_url": "https://picsum.photos/seed/sci6/800/450",
+    "offset_minutes": 444
+  }
+]

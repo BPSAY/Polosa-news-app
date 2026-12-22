@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "sport",
+    "title": "Сборная России выиграла этап Кубка мира по лыжам",
+    "summary": "Наши спортсмены заняли первые два места в гонке с раздельным стартом. Тренер отметил отличную лыжную подготовку команды.",
+    "source": "Чемпионат",
+    "url": "https://demo.polosa.local/sport/1",
+    "image_url": "https://picsum.photos/seed/sport1/800/450",
+    "offset_minutes": 703
+  },
+  {
+    "topic": "sport",
+    "title": "Клуб объявил о переходе звёздного полузащитника",
+    "summary": "Контракт рассчитан на три года. Сумма трансфера не раскрывается, но, по данным источников, она рекордная для клуба.",
+    "source": "Спорт-Экспресс",
+    "url": "https://demo.polosa.local/sport/2",
+    "image_url": "https://picsum.photos/seed/sport2/800/450",
+    "offset_minutes": 740
+  },
+  {
+    "topic": "sport",
+    "title": "Теннисистка вышла в финал турнира серии WTA",
+    "summary": "В полуфинале она одержала победу в трёх сетах. В финале её ждёт соперница из первой десятки рейтинга.",
+    "source": "Чемпионат",
+    "url": "https://demo.polosa.local/sport/3",
+    "image_url": "",
+    "offset_minutes": 777
+  },
+  {
+    "topic": "sport",
+    "title": "Хоккеисты одержали волевую победу в овертайме",
+    "summary": "Проигрывая две шайбы, команда сумела переломить ход матча и вырвать победу. Решающий гол забит за секунду до сирены.",
+    "source": "Спорт-Экспресс",
+    "url": "https://demo.polosa.local/sport/4",
+    "image_url": "https://picsum.photos/seed/sport4/800/450",
+    "offset_minutes": 814
+  },
+  {
+    "topic": "sport",
+    "title": "Российские пловцы установили рекорд на короткой воде",
+    "summary": "В эстафете команда улучшила национальное достижение. Спортсмены готовятся к главному старту сезона.",
+    "source": "Чемпионат",
+    "url": "https://demo.polosa.local/sport/5",
+    "image_url": "https://picsum.photos/seed/sport5/800/450",
+    "offset_minutes": 851
+  },
+  {
+    "topic": "sport",
+    "title": "Тренер сборной подвёл итоги прошедшего сезона",
+    "summary": "На пресс-конференции он рассказал о планах на будущий год и о подготовке молодых спортсменов.",
+    "source": "Спорт-Экспресс",
+    "url": "https://demo.polosa.local/sport/6",
+    "image_url": "https://picsum.photos/seed/sport6/800/450",
+    "offset_minutes": 888
+  }
+]

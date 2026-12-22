@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "3dnews",
+    "topic": "tech",
+    "source": "3DNews",
+    "url": "https://3dnews.ru/news/rss/"
+  },
+  {
+    "slug": "ixbt",
+    "topic": "tech",
+    "source": "iXBT",
+    "url": "https://www.ixbt.com/export/news.rss"
+  },
+  {
+    "slug": "nakedscience",
+    "topic": "science",
+    "source": "Naked Science",
+    "url": "https://naked-science.ru/feed"
+  },
+  {
+    "slug": "naukatv",
+    "topic": "science",
+    "source": "Наука ТВ",
+    "url": "https://naukatv.ru/rss"
+  },
+  {
+    "slug": "un",
+    "topic": "world",
+    "source": "Новости ООН",
+    "url": "https://news.un.org/feed/subscribe/ru/news/all/rss.xml"
+  },
+  {
+    "slug": "anadolu",
+    "topic": "world",
+    "source": "Анадолу",
+    "url": "https://www.aa.com.tr/ru/rss/default?cat=live"
+  },
+  {
+    "slug": "championat",
+    "topic": "sport",
+    "source": "Чемпионат",
+    "url": "https://www.championat.com/rss/news/"
+  },
+  {
+    "slug": "sportexpress",
+    "topic": "sport",
+    "source": "Спорт-Экспресс",
+    "url": "https://www.sport-express.ru/services/materials/news/se/"
+  },
+  {
+    "slug": "artnewspaper",
+    "topic": "culture",
+    "source": "The Art Newspaper Russia",
+    "url": "https://www.theartnewspaper.ru/rss/"
+  },
+  {
+    "slug": "kanobu",
+    "topic": "culture",
+    "source": "Канобу",
+    "url": "https://kanobu.ru/rss/news.xml"
+  }
+]
