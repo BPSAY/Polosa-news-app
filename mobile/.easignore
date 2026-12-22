@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.expo/
+android/
+ios/
+*.apk
+*.aab
+../release/
+release/
+../docs/
+.env
