@@ -1,0 +1,21 @@
+# dependencies & build output
+node_modules/
+dist/
+web-build/
+.expo/
+android/
+ios/
+
+# temp files
+.tmp_*
+.ptc-repl-*
+*.log
+
+# databases
+*.db
+*.db-wal
+*.db-shm
+
+# os
+Thumbs.db
+.DS_Store
