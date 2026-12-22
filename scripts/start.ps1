@@ -6,6 +6,22 @@ Set-Location $root
 
 Write-Host "Полоса — запуск контейнеров" -ForegroundColor Green
 
+Write-Host "Проверка портов 3000 / 8080…"
+foreach ($port in 3000, 8080) {
+  $conn = Get-NetTCPConnection -LocalPort $port -State Listen -ErrorAction SilentlyContinue |
+    Where-Object { $_.OwningProcess -ne 0 } | Select-Object -First 1
+  if ($conn) {
+    $proc = Get-CimInstance Win32_Process -Filter ("ProcessId=" + $conn.OwningProcess) -ErrorAction SilentlyContinue
+    $isDocker = $false
+    if ($proc -and $proc.Name -match "docker|vpnkit|wslrelay|wslservice|wslhost|com.docker") { $isDocker = $true }
+    if (-not $isDocker) {
+      $who = if ($proc) { $proc.Name + " (PID " + $proc.ProcessId + ")" } else { [string]$conn.OwningProcess }
+      Write-Host ("[!] Порт " + $port + " уже занят процессом: " + $who) -ForegroundColor Yellow
+      if ($proc) { Write-Host ("    " + $proc.CommandLine) }
+      Write-Host "    Остановите этот процесс или поменяйте порт в docker-compose.yml, иначе по этому адресу откроется чужая страница."
+    }
+  }
+}
 if (-not (Get-Command docker -ErrorAction SilentlyContinue)) {
   Write-Host "Docker не найден. Установите Docker Desktop:" -ForegroundColor Red
   Write-Host "  winget install -e --id Docker.DockerDesktop"

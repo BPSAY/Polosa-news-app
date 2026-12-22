@@ -150,6 +150,20 @@ https://docs.expo.dev/troubleshooting/windows-long-paths/
    В течение ~15 секунд Go замечает, что индекс пуст, и пересылает все статьи заново — поиск
    восстанавливается сам, без ручных действий.
 
+### Сайт открывается, но показывает чужую страницу или 404
+
+Порт 3000 занят другим приложением (например, у вас запущен какой-то dev-сервер), и Docker не
+смог привязать порт. Проверьте, кто занимает порт, и остановите его:
+
+```powershell
+Get-NetTCPConnection -LocalPort 3000 -State Listen | Select-Object LocalAddress,OwningProcess
+Get-CimInstance Win32_Process -Filter "ProcessId=<PID из прошлой строки>" | Select-Object Name,CommandLine
+Stop-Process -Id <PID> -Force
+```
+
+Затем заново: `docker compose up -d --force-recreate web`. `scripts\start.ps1` теперь сам
+предупреждает, если порт занят посторонним процессом.
+
 ---
 
 ## Проверки
