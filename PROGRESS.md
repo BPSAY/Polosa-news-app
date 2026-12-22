@@ -24,3 +24,9 @@
 
 ## Запуск
 docker compose up --build  →  сайт http://localhost:3000, API :8080, движок 127.0.0.1:8090
+
+## APK собран (EAS cloud)
+- Build id: 65cfebd1-0ccd-4b5f-b02d-2f3866a557b5 (FINISHED).
+- APK: release/polosa.apk (90.4 MB, 1294 entries; AndroidManifest.xml + classes.dex + native libs).
+- Разблокировавшая правка: compileSdk=37 (модули SDK58 требуют 37), targetSdk остаётся 36.
+- Установка: https://expo.dev/accounts/bpsay/projects/polosa/builds/65cfebd1-0ccd-4b5f-b02d-2f3866a557b5 или adb install -r release/polosa.apk
