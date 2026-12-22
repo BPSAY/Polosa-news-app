@@ -47,7 +47,7 @@ export default function ProfileScreen() {
 
         <View style={[styles.block, styles.card]}>
           <Text style={styles.sectionTitle}>Адрес сервера</Text>
-          <Text style={styles.hint}>Например http://192.168.1.20:8080 — адрес вашего компьютера в локальной сети. Телефон и ПК должны быть в одной сети Wi-Fi.</Text>
+          <Text style={styles.hint}>Введите IP вашего компьютера в локальной сети, например 192.168.1.110 (порт 8080 добавится автоматически), или полный адрес http://192.168.1.110:8080. Телефон и ПК должны быть в одной сети Wi-Fi.</Text>
           <TextInput
             style={styles.input}
             value={url}
