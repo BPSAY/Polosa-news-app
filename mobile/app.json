@@ -33,7 +33,7 @@
             "usesCleartextTraffic": true,
             "targetSdkVersion": 36,
             "minSdkVersion": 24,
-            "compileSdkVersion": 36
+            "compileSdkVersion": 37
           }
         }
       ]
@@ -51,7 +51,14 @@
       "favicon": "./assets/favicon.png"
     },
     "extra": {
-      "router": {}
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "c7644429-71c5-4998-a611-2291bf5dcf9b"
+      }
     }
   }
 }
