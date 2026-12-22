@@ -340,12 +340,18 @@ engine$ (в Docker) ./build/engine_tests
 
 ### Android (APK)
 
-Сборка APK делается облаком Expo (нужен вход в аккаунт) — команда в README. Конфигурация
-проверена `expo prebuild`: `android.targetSdkVersion=36`, `android:usesCleartextTraffic="true"`,
-`ACCESS_LOCAL_NETWORK` **не** объявлен (при targetSdk 36 запросы к ПК проходят без разрешения).
+APK собран в облаке Expo (EAS, профиль `preview`, internal distribution):
+
+- сборка `65cfebd1-0ccd-4b5f-b02d-2f3866a557b5` — **FINISHED**, артефакт положен в
+  `release/polosa.apk` (90 МБ; внутри `AndroidManifest.xml`, `classes.dex`, нативные библиотеки);
+- первая попытка упала на `:app:checkReleaseAarMetadata`: 11 модулей Expo SDK 58 требуют
+  `compileSdk >= 37`. Исправлено так: `compileSdkVersion=37`, при этом `targetSdkVersion=36`
+  (compileSdk и targetSdk независимы — приложение по-прежнему не декларирует поведение Android 17);
+- конфигурация проверена `expo prebuild`: `android:usesCleartextTraffic="true"`,
+  `ACCESS_LOCAL_NETWORK` **не** объявлен, targetSdk 36, compileSdk 37, minSdk 24.
 
 > **Часть про установку на реальный телефон/эмулятор не проверена** — на этой машине нет
-> подключённого устройства через `adb` и нет Android SDK. Ниже — чек-лист ручной проверки.
+> подключённого устройства через `adb`. APK установлен не был; чек-лист ручной проверки ниже.
 
 **Чек-лист ручной проверки на телефоне:**
 
@@ -360,4 +366,3 @@ engine$ (в Docker) ./build/engine_tests
    закладка и комментарий видны.
 6. Остановить движок на ПК (`docker compose stop engine`): в приложении поиск покажет сообщение,
    а лента продолжит работать. Запустить обратно — поиск восстановится.
-
